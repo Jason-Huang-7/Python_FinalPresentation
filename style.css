@@ -1,0 +1,26 @@
+body {
+    background-color: #f5f3f0;
+    font-family: "Microsoft JhengHei", sans-serif;
+}
+
+.navbar {
+    box-shadow: 0 2px 8px rgba(225, 126, 27, 0.1);
+}
+
+h1 {
+    color: #d68427;
+    font-weight: 700;
+}
+
+.card {
+    border: none;
+    border-radius: 16px;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.table {
+    margin-bottom: 0;
+}

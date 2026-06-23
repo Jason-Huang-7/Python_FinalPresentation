@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>零件清單 - NCU BoltNut Robotics</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">NCU BoltNut Robotics</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="/">首頁</a>
+                <a class="nav-link" href="/members">成員名單</a>
+                <a class="nav-link active" href="/parts">零件清單</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h1 class="mb-4">零件清單</h1>
+        <p class="text-muted">請選擇零件分類：</p>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="/parts/structure" class="text-decoration-none">
+                    <div class="card shadow-sm h-100 text-center">
+                        <div class="card-body">
+                            <h3>結構元件</h3>
+                            <p class="text-muted">輪子、支架、鋁擠型等</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <a href="/parts/power" class="text-decoration-none">
+                    <div class="card shadow-sm h-100 text-center">
+                        <div class="card-body">
+                            <h3>動力元件</h3>
+                            <p class="text-muted">馬達、伺服馬達、減速馬達等</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <a href="/parts/driver" class="text-decoration-none">
+                    <div class="card shadow-sm h-100 text-center">
+                        <div class="card-body">
+                            <h3>驅動板</h3>
+                            <p class="text-muted">Arduino、ESP32、Motor Driver 等</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
